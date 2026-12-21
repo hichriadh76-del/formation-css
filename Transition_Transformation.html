@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<link rel="stylesheet" type="text/css" href="transition.css">
+	<title>Transition & Transformation</title>
+<style>
+body{background-color:#EEECCC;}
+.translation{width:100px;
+ height:100px;
+ 
+ background-color:#00FF00;
+margin:auto;
+margin-bottom:10px;
+transition:transform 2s;}
+.translation:hover{transform:translate(100px);}
+
+.rotation{width:100px;
+ height:100px;
+
+ background-color:#54ACEE;
+margin:auto;
+ margin-bottom:10px;
+transition:transform 2s;}
+.rotation:hover{transform:rotate(360deg);}
+
+.zoom{width:100px;
+ height:100px;
+ 
+ background-color:coral;
+margin:auto;
+margin-bottom:10px;
+transition:transform 2s;}
+.zoom:hover{transform:scale(1.5);}
+
+.skew{width:100px;
+ height:100px;
+ 
+ background-color:red;
+margin:auto;
+margin-bottom:10px;
+transition:transform 2s;}
+.skew:hover{transform:skew(45deg);}
+</style>    
+</head>
+<body>
+
+
+<div class="translation">Translate()</div>
+<div class="rotation">Rotate()</div>
+<div class="zoom">Scale()</div>
+<div class="skew">Skew()</div>
+
+
+</body>
+</html>
